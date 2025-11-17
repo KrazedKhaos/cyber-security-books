@@ -1,0 +1,227 @@
+[
+  {
+    "source": "database",
+    "id": 0,
+    "value": "db_record_0",
+    "timestamp": "2025-11-17T09:11:48.591160",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 1,
+    "value": "db_record_1",
+    "timestamp": "2025-11-17T09:11:48.591166",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 2,
+    "value": "db_record_2",
+    "timestamp": "2025-11-17T09:11:48.591168",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 3,
+    "value": "db_record_3",
+    "timestamp": "2025-11-17T09:11:48.591170",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 4,
+    "value": "db_record_4",
+    "timestamp": "2025-11-17T09:11:48.591172",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 5,
+    "value": "db_record_5",
+    "timestamp": "2025-11-17T09:11:48.591174",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 6,
+    "value": "db_record_6",
+    "timestamp": "2025-11-17T09:11:48.591177",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 7,
+    "value": "db_record_7",
+    "timestamp": "2025-11-17T09:11:48.591179",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 8,
+    "value": "db_record_8",
+    "timestamp": "2025-11-17T09:11:48.591180",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "database",
+    "id": 9,
+    "value": "db_record_9",
+    "timestamp": "2025-11-17T09:11:48.591182",
+    "metadata": {
+      "limit": 10,
+      "endpoint": "/api/data",
+      "sensor_id": "sensor_001",
+      "samples": 5
+    }
+  },
+  {
+    "source": "api",
+    "id": 0,
+    "endpoint": "/api/data",
+    "response": "api_data_0",
+    "timestamp": "2025-11-17T09:11:48.591215"
+  },
+  {
+    "source": "api",
+    "id": 1,
+    "endpoint": "/api/data",
+    "response": "api_data_1",
+    "timestamp": "2025-11-17T09:11:48.591218"
+  },
+  {
+    "source": "api",
+    "id": 2,
+    "endpoint": "/api/data",
+    "response": "api_data_2",
+    "timestamp": "2025-11-17T09:11:48.591220"
+  },
+  {
+    "source": "api",
+    "id": 3,
+    "endpoint": "/api/data",
+    "response": "api_data_3",
+    "timestamp": "2025-11-17T09:11:48.591222"
+  },
+  {
+    "source": "api",
+    "id": 4,
+    "endpoint": "/api/data",
+    "response": "api_data_4",
+    "timestamp": "2025-11-17T09:11:48.591224"
+  },
+  {
+    "source": "api",
+    "id": 5,
+    "endpoint": "/api/data",
+    "response": "api_data_5",
+    "timestamp": "2025-11-17T09:11:48.591226"
+  },
+  {
+    "source": "api",
+    "id": 6,
+    "endpoint": "/api/data",
+    "response": "api_data_6",
+    "timestamp": "2025-11-17T09:11:48.591228"
+  },
+  {
+    "source": "api",
+    "id": 7,
+    "endpoint": "/api/data",
+    "response": "api_data_7",
+    "timestamp": "2025-11-17T09:11:48.591229"
+  },
+  {
+    "source": "api",
+    "id": 8,
+    "endpoint": "/api/data",
+    "response": "api_data_8",
+    "timestamp": "2025-11-17T09:11:48.591231"
+  },
+  {
+    "source": "api",
+    "id": 9,
+    "endpoint": "/api/data",
+    "response": "api_data_9",
+    "timestamp": "2025-11-17T09:11:48.591234"
+  },
+  {
+    "source": "sensor",
+    "sensor_id": "sensor_001",
+    "reading": 20.014804650107386,
+    "unit": "celsius",
+    "timestamp": "2025-11-17T09:11:48.594328"
+  },
+  {
+    "source": "sensor",
+    "sensor_id": "sensor_001",
+    "reading": 25.7775265447578,
+    "unit": "celsius",
+    "timestamp": "2025-11-17T09:11:48.594334"
+  },
+  {
+    "source": "sensor",
+    "sensor_id": "sensor_001",
+    "reading": 28.523714671288836,
+    "unit": "celsius",
+    "timestamp": "2025-11-17T09:11:48.594336"
+  },
+  {
+    "source": "sensor",
+    "sensor_id": "sensor_001",
+    "reading": 25.344362830001774,
+    "unit": "celsius",
+    "timestamp": "2025-11-17T09:11:48.594337"
+  },
+  {
+    "source": "sensor",
+    "sensor_id": "sensor_001",
+    "reading": 23.85425549694552,
+    "unit": "celsius",
+    "timestamp": "2025-11-17T09:11:48.594339"
+  }
+]

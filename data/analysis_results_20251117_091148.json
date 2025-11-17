@@ -1,0 +1,36 @@
+{
+  "analysis_results": {
+    "model_type": "statistical",
+    "data_count": 25,
+    "timestamp": "2025-11-17T09:11:48.595013",
+    "statistics": {
+      "numeric_fields": [
+        "id",
+        "reading"
+      ],
+      "statistics": {
+        "id": {
+          "count": 20,
+          "mean": 4.5,
+          "min": 0,
+          "max": 9,
+          "sum": 90
+        },
+        "reading": {
+          "count": 5,
+          "mean": 24.702932838620264,
+          "min": 20.014804650107386,
+          "max": 28.523714671288836,
+          "sum": 123.51466419310131
+        }
+      },
+      "total_records": 25
+    }
+  },
+  "insights": [
+    "Analyzed 25 data points",
+    "Found 2 numeric fields for statistical analysis",
+    "Analysis completed using statistical model"
+  ],
+  "saved_at": "2025-11-17T09:11:48.595101"
+}

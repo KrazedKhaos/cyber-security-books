@@ -1,0 +1,54 @@
+# Multi-Agent System Configuration
+
+system:
+  name: "Multi-Agent Processing System"
+  version: "1.0.0"
+  log_level: "INFO"
+
+agents:
+  data_collector:
+    agent_id: "DataCollector"
+    enabled: true
+    config:
+      data_sources:
+        - "database"
+        - "api"
+        - "sensor"
+      output_dir: "data"
+      
+  analysis_model:
+    agent_id: "AnalysisModel"
+    enabled: true
+    config:
+      model_type: "statistical"  # Options: statistical, classification, predictive
+      output_dir: "data"
+      
+  automation_trigger:
+    agent_id: "AutomationTrigger"
+    enabled: true
+    config:
+      output_dir: "data"
+      
+  report_generator:
+    agent_id: "ReportGenerator"
+    enabled: true
+    config:
+      report_format: "json"  # Options: json, html, pdf
+      output_dir: "reports"
+      include_charts: false
+
+pipeline:
+  execution_order:
+    - "DataCollector"
+    - "AnalysisModel"
+    - "AutomationTrigger"
+    - "ReportGenerator"
+  
+  retry_on_failure: true
+  max_retries: 3
+  timeout_seconds: 300
+
+output:
+  base_directory: "."
+  create_subdirectories: true
+  archive_old_files: false
